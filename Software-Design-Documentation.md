@@ -21,7 +21,7 @@ and the birth This includes emotional support, relevant information, and guidanc
 * Sending a reminder: this requirement may refer to the ability to send automatic reminders to women who are pregnant near the date of her birth (two weeks before). The goal is to help women organize and prepare for finding work and going to the hospital at the right time for them
 
 
-## UML Diagrams
+## UML Diagram
 
 ![UseCaseDiagram6](https://github.com/Esraa1810/Tomkhut_bahava/assets/88514323/4b34f970-b7ab-445e-9614-f01e94050c55)
 
