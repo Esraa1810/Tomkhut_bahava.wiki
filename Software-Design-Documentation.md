@@ -4,7 +4,7 @@ and the birth This includes emotional support, relevant information, and guidanc
 
 ## Requirements
 
-##UML Diagrams
+## UML Diagrams
 
-##UML Template
+## UML Template
 
