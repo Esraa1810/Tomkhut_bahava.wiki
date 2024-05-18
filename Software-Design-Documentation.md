@@ -4,7 +4,7 @@ and the birth This includes emotional support, relevant information, and guidanc
 
 ## Requirements
 
-- [Functional Requirements](wiki/Functional-Requirements)
+ [Functional Requirements](wiki/Functional-Requirements)
 * The system supports sending messages between users.
 
 * Creating reports and analyzes on the activities of the volunteers and the young girls.
@@ -13,7 +13,7 @@ and the birth This includes emotional support, relevant information, and guidanc
 
 * The system supports at least two users (association users).
 
-- [Non-Functional Requirements](wiki/Non-Functional-Requirements)
+ [Non-Functional Requirements](wiki/Non-Functional-Requirements)
 * Automatic logout: The system's requirement to automatically logout after a certain time (half an hour) of inactivity can be important for preventing access to unauthorized information and improving information security.
 
 * Sending a reminder: this requirement may refer to the ability to send automatic reminders to women who are pregnant near the date of her birth (two weeks before). The goal is to help women organize and prepare for finding work and going to the hospital at the right time for them
@@ -23,5 +23,5 @@ and the birth This includes emotional support, relevant information, and guidanc
 ## UML Template
 
 ## critical path 
-[Critical Path Tomkhot Bahava .pdf](https://github.com/Esraa1810/Tomkhut_bahava/files/15364298/Critical.Path.Tomkhot.Bahava.pdf)
+[View the Project Specification Document (PDF)](https://github.com/Esraa1810/Tomkhut_bahava/blob/main/path_to_your_pdf_file.pdf)
 
