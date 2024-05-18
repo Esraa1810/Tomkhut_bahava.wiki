@@ -26,6 +26,7 @@ and the birth This includes emotional support, relevant information, and guidanc
 ![UseCaseDiagram6](https://github.com/Esraa1810/Tomkhut_bahava/assets/88514323/4b34f970-b7ab-445e-9614-f01e94050c55)
 
 ## UML Template
+[templates.pdf](templates.pdf)
 
 ## critical path 
 [View the Project Specification Document (PDF)](https://github.com/Esraa1810/Tomkhut_bahava/blob/main/Critical%20Path%20Tomkhot%20Bahava%20.pdf)
