@@ -5,9 +5,18 @@ and the birth This includes emotional support, relevant information, and guidanc
 ## Requirements
 
 - [Functional Requirements](wiki/Functional-Requirements)
+* The system supports sending messages between users.
+
+* Creating reports and analyzes on the activities of the volunteers and the young girls.
+
+* The system supports generating statistical data, and generating graphs according to queries.
+
+* The system supports at least two users (association users).
 
 - [Non-Functional Requirements](wiki/Non-Functional-Requirements)
+* Automatic logout: The system's requirement to automatically logout after a certain time (half an hour) of inactivity can be important for preventing access to unauthorized information and improving information security.
 
+* Sending a reminder: this requirement may refer to the ability to send automatic reminders to women who are pregnant near the date of her birth (two weeks before). The goal is to help women organize and prepare for finding work and going to the hospital at the right time for them
 ## UML Diagrams
 ![UseCaseDiagram6](https://github.com/Esraa1810/Tomkhut_bahava/assets/88514323/4b34f970-b7ab-445e-9614-f01e94050c55)
 
