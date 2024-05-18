@@ -27,7 +27,8 @@ and the birth This includes emotional support, relevant information, and guidanc
 
 ## UML Template
 [templates.pdf](templates.pdf)
-● Use Case: Administrator Log in
+
+**###  ● Use Case: Administrator Log in**
 Name: Tomkhot bahava Log in
 Brief Description: This use case describes how an administrator logs into the Pregnant
 Girls Data Management System.
@@ -48,7 +49,7 @@ Exception Flows:
 Post Conditions: The administrator is logged into the system and can access the
 available functionalities.
 ______________________________________________________________________
-● Use Case: Enter New Case
+**### ● Use Case: Enter New Case**
 Name: Enter pregnant girl case, Volunteer, or Administrator
 Brief Description: Allows the administrator to enter details of a new pregnant girl case,
 volunteer, or administrator into the system.
@@ -72,7 +73,7 @@ Exception Flows:
 Post Conditions: The new pregnant girl case, volunteer, or administrator is recorded in
 the system.
 ______________________________________________________________________
-● Use Case: Manage User Profile
+**### ● Use Case: Manage User Profile**
 Name: Manage User Profile
 Brief Description: Allows the administrator to manage user profiles in the system.
 Actors: Administrator
@@ -102,7 +103,7 @@ found.
 Post Conditions: The user profile is updated or a new user profile is created in the
 system.
 ______________________________________________________________________
-● Use Case: Search for Information
+**### ● Use Case: Search for Information**
 Name: : Search for Pregnant Girl Case, Volunteer, or User Information
 Brief Description: Allows the administrator to search for information related to
 pregnant girl cases, volunteers, or users by their ID or name.
@@ -127,7 +128,7 @@ Exception Flows: None
 Post Conditions: The administrator can view the search results for the specified
 criteria.
 ______________________________________________________________________
-● Use Case: View Archived Cases
+**### ● Use Case: View Archived Cases**
 Name: View Archived Pregnant Girl Cases
 Brief Description: Allows the administrator to view archived pregnant girl cases. By
 selecting a name from the list, the administrator can access detailed information about
@@ -150,7 +151,7 @@ available.
 Post Conditions: The administrator can view the details of the archived pregnant girl
 cases by selecting names from the list.
 ______________________________________________________________________
-● Use Case: Send Messages
+**### ● Use Case: Send Messages**
 Name: Send Messages Between Users
 Brief Description: Allows a user to send messages to another user within the system.
 Actors: User
@@ -171,7 +172,7 @@ Exception Flows:
 2. The use case terminates.
 Post Conditions: The message is sent to the selected recipients.
 ______________________________________________________________________
-● Use Case: View Statistics
+**### ● Use Case: View Statistics**
 Name: View Pregnant Girl Case Statistics
 Brief Description: Allows the administrator to view statistics related to pregnant girl
 cases.
