@@ -91,10 +91,10 @@ system.
 ______________________________________________________________________
 #  ● Use Case: Search for Information
 ### Name: 
- Search for Pregnant Girl Case, Volunteer, or User Information
+ Search for Pregnant Girl, Volunteer, or frameworks
 ### Brief Description: 
 Allows the administrator to search for information related to
-pregnant girl cases, volunteers, or users by their ID or name.
+pregnant girl cases, volunteers, or users by their phone number, name .
 ### Actors:
  Administrator
 ### Preconditions:
@@ -105,7 +105,7 @@ volunteers, or users in the system.
 2. The system displays a search interface.
 3. The administrator selects the type of information to search for (pregnant girl
 case, volunteer, or user).
-4. The administrator enters the search criteria (ID or name).
+4. The administrator enters the search criteria (phone number or name).
 5. The administrator initiates the search.
 6. The system searches the database based on the provided criteria.
 7. The system displays the search results.
