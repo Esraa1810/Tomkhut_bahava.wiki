@@ -16,12 +16,12 @@ This use case describes how an administrator logs into the Pregnant Girls Data M
 Administrator
 
 ### Preconditions:
-The administrator has a valid username and password.
+The administrator has a valid email and password.
 
 ### Basic Flow:
 1. The administrator launches the website.
 2. The system displays the login page.
-3. The administrator enters their username and password.
+3. The administrator enters their email and password.
 4. The administrator clicks the "Login" button.
 5. The system validates the entered credentials.
 6. The system displays the main application window.
@@ -30,7 +30,7 @@ The administrator has a valid username and password.
 None
 
 ### Exception Flows:
-**3a. The administrator enters an invalid username or password.**
+**3a. The administrator enters an invalid email or password.**
 1. The system displays an error message indicating invalid credentials.
 2. The use case resumes at step 2.
 
