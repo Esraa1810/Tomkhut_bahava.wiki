@@ -187,27 +187,25 @@ None
 ### Post Conditions:
  The administrator can view the selected report and analyze the data.
 ________________________________________________________________________________
- # ●Use Case: Join to the association
-### Name: 
+Use Case: Join to the Association
+Name:
 הצטרפות לעמותה
-### Brief Description: Allows a admin to add a new admins
-### Actors:
- User
-### Preconditions: 
-the admin 
-### Basic Flow:
-1. The user selects the "הודעות" option.
-2. The system displays a list of user profiles.
-3. The user selects one recipient.
-4. The system displays a message composition interface.
-5. The user composes the message and sends it.
-6. The system delivers the message to the selected recipients.
-7. all the messages sent/received/favorite will appear , also the user can delete each or all messages .
-### Alternate Flows:
- None
-### Exception Flows:
-2a. There are no user profiles in the system.
-1. The system displays a message indicating no user profiles are available.
-2. The use case terminates.
-### Post Conditions: 
-The message is sent to the selected recipients.
+Brief Description:
+Allows an admin to add new girls or volunteers.
+Actors:
+Admin
+Preconditions:
+The admin can fill out a document to add a new girl or volunteer.
+
+Basic Flow:
+The admin selects the "הצטרפות לעמותה" option.
+The system displays the form with all requirements to add a new girl or volunteer.
+The admin fills out the form and submits it to add a new girl or volunteer.
+The system displays a success message.
+Alternate Flows:
+None
+
+Exception Flows:
+If there are validation errors in the form, the system displays the errors, and the admin must correct them before resubmitting.
+___________________________________________________________________________________________________________________________________
+
