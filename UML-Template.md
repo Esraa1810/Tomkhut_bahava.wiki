@@ -26,7 +26,7 @@ available functionalities.
 ______________________________________________________________________
 # ● Use Case: Enter New Case
 ### Name:
- Enter pregnant girl case, Volunteer, or Administrator
+הוספה 
 ### Brief Description:
  Allows the administrator to enter details of a new pregnant girl case,
 volunteer, or administrator into the system.
@@ -54,11 +54,11 @@ None
 The new pregnant girl case, volunteer, or administrator is recorded in
 the system.
 ______________________________________________________________________
-# ● Use Case: Manage User Profile
+# ● Use Case: ADD NEW ADMIN
 ### Name:
  Manage User Profile
 ### Brief Description:
- Allows the administrator to manage user profiles in the system.
+ Allows the administrator to add new users in the system.
 ### Actors:
  Administrator
 ### Preconditions: 
@@ -72,6 +72,7 @@ The administrator is logged into the system.
 6. The administrator saves the changes.
 7. The system updates the user profile in the database.
 8. The system displays a success message.
+9. The administrator can delete his account .
 ### Alternate Flows:
 5a. The administrator chooses to create a new user profile.
 1. The system displays a form to enter new user profile details.
@@ -118,36 +119,7 @@ search criteria.
  None
 ### Post Conditions:
  The administrator can view the search results for the specified
-criteria.
-______________________________________________________________________
-# ● Use Case: View Archived Cases
-### Name:
- View Archived Pregnant Girl Cases
-### Brief Description:
- Allows the administrator to view archived pregnant girl cases. By
-selecting a name from the list, the administrator can access detailed information about
-that case.
-### Actors: 
-Administrator
-Preconditions: The administrator is logged into the system, and there are archived
-cases in the system.
-### Basic Flow:
-1. The administrator selects the "View Archived Cases" option.
-2. The system displays a list of archived cases, showing the names of the
-girls whose cases have ended.
-3. The administrator selects a name from the list.
-4. The system displays the detailed data page of the selected case.
-### Alternate Flows: 
-None
-### Exception Flows:
-2a. There are no archived cases in the system.
-1. The system displays a message indicating no archived cases are
-available.
-2. The use case terminates.
-### Post Conditions:
- The administrator can view the details of the archived pregnant girl
-cases by selecting names from the list.
-______________________________________________________________________
+criteria.._____________________________________________________________
  # ●Use Case: Send Messages
 ### Name: 
 Send Messages Between Users
@@ -158,13 +130,13 @@ Send Messages Between Users
 The user is logged into the system, and there are other user profiles in
 the system.
 ### Basic Flow:
-1. The user selects the "Send Messages" option.
+1. The user selects the "הודעות" option.
 2. The system displays a list of user profiles.
-3. The user selects one or more recipients.
+3. The user selects one recipient.
 4. The system displays a message composition interface.
 5. The user composes the message and sends it.
 6. The system delivers the message to the selected recipients.
-7. The system displays a success message.
+7. all the messages sent/received/favorite will appear , also the user can delete each or all messages .
 ### Alternate Flows:
  None
 ### Exception Flows:
@@ -179,7 +151,7 @@ ______________________________________________________________________
 View Pregnant Girl Case Statistics
 ### Brief Description:
  Allows the administrator to view statistics related to pregnant girl
-cases.
+cases / volunteers / framework.
 ### Actors: 
 Administrator
 ### Preconditions: 
@@ -191,10 +163,10 @@ system.
 ______________________________________________________________________
 #  ● Use Case: View Reports
 ### Name:
- View Reports of Pregnant Girls
+ View Reports of Pregnant Girls / volunteers/frameworks
 ### Brief Description:
  Allows the administrator to view various reports related to pregnant
-girls, such as a list of girls from a specific location like Jerusalem.
+girls, volunteers , frameworks such as a list of girls from a specific location like Jerusalem.
 ### Actors:
  Administrator
 ### Preconditions:
@@ -214,3 +186,28 @@ None
 2. The use case terminates.
 ### Post Conditions:
  The administrator can view the selected report and analyze the data.
+________________________________________________________________________________
+ # ●Use Case: Join to the association
+### Name: 
+הצטרפות לעמותה
+### Brief Description: Allows a admin to add a new admins
+### Actors:
+ User
+### Preconditions: 
+the admin 
+### Basic Flow:
+1. The user selects the "הודעות" option.
+2. The system displays a list of user profiles.
+3. The user selects one recipient.
+4. The system displays a message composition interface.
+5. The user composes the message and sends it.
+6. The system delivers the message to the selected recipients.
+7. all the messages sent/received/favorite will appear , also the user can delete each or all messages .
+### Alternate Flows:
+ None
+### Exception Flows:
+2a. There are no user profiles in the system.
+1. The system displays a message indicating no user profiles are available.
+2. The use case terminates.
+### Post Conditions: 
+The message is sent to the selected recipients.
