@@ -1,4 +1,6 @@
-## Test Case Name: Validate Israeli ID
+# Test Cases
+
+## 1. Validate Israeli ID
 
 **Description:** Ensure the system correctly validates Israeli ID numbers when creating girl and volunteer records.
 
@@ -12,7 +14,7 @@
 
 ---
 
-## Test Case Name: Validate Phone Number
+## 2. Validate Phone Number
 
 **Description:** Ensure the system correctly validates phone numbers when creating girl, volunteer, and framework records.
 
@@ -26,7 +28,7 @@
 
 ---
 
-## Test Case Name: Search Functionality
+## 3. Search Functionality
 
 **Description:** Ensure the search functionality works correctly for girls, volunteers, and frameworks by name or phone number.
 
@@ -40,7 +42,7 @@
 
 ---
 
-## Test Case Name: Query Interface
+## 4. Query Interface
 
 **Description:** Ensure the system can query and display a list of girls, volunteers, or frameworks based on specific criteria such as city, status, or role.
 
@@ -54,7 +56,7 @@
 
 ---
 
-## Test Case Name: Validate Birth Date
+## 5. Validate Birth Date
 
 **Description:** Ensure the system correctly validates that the birth date is not in the future when creating a girl or volunteer record.
 
@@ -68,21 +70,7 @@
 
 ---
 
-## Test Case Name: Validate Unique Phone Number
-
-**Description:** Ensure the system correctly checks for unique phone numbers when creating girl, volunteer, and framework records.
-
-**Preconditions:** User must be on the "Create Girl", "Create Volunteer", or "Create Framework" form.
-
-**Steps:**
-1. Enter a phone number that already exists in the system.
-2. Click the "Submit" button.
-
-**Expected Result:** An error message is displayed indicating that the phone number already exists in the system.
-
----
-
-## Test Case Name: Display Error Messages
+## 6. Display Error Messages
 
 **Description:** Ensure the system displays appropriate error messages for invalid input data when creating a record.
 
@@ -96,7 +84,7 @@
 
 ---
 
-## Test Case Name: Validate Non-Israeli ID Checkbox
+## 7. Validate Non-Israeli ID Checkbox
 
 **Description:** Ensure the system correctly enables/disables the ID field based on the non-Israeli ID checkbox.
 
@@ -112,37 +100,7 @@
 
 ---
 
-## Test Case Name: Validate Support Data
-
-**Description:** Ensure the system correctly validates the support data fields when creating a support record for a girl.
-
-**Preconditions:** User must be on the "Create Girl" form and have added a support record.
-
-**Steps:**
-1. Enter invalid data in the support record fields (e.g., end date before start date).
-2. Click the "Submit" button.
-
-**Expected Result:** Error messages are displayed for the invalid support data fields.
-
----
-
-## Test Case Name: Display Success Message
-
-**Description:** Ensure the system displays a success message when a girl, volunteer, or framework record is created successfully.
-
-**Preconditions:** User must be on the "Create Girl", "Create Volunteer", or "Create Framework" form.
-
-**Steps:**
-1. Enter valid data in all required fields.
-2. Click the "Submit" button.
-
-**Expected Result:** A success message is displayed indicating the record was created successfully.
-
----
-
-## Additional Test Cases Based on Provided Files:
-
-### Test Case Name: Validate Admin Details Update
+## 8. Validate Admin Details Update
 
 **Description:** Ensure the system correctly updates admin details.
 
@@ -156,7 +114,7 @@
 
 ---
 
-### Test Case Name: Login Functionality
+## 9. Login Functionality
 
 **Description:** Ensure the login functionality works correctly.
 
@@ -170,7 +128,7 @@
 
 ---
 
-### Test Case Name: Admin Addition
+## 10. Admin Addition
 
 **Description:** Ensure the system correctly adds a new admin.
 
@@ -183,47 +141,3 @@
 **Expected Result:** The system displays a success message indicating that the admin was added successfully, and the new admin appears in the admin list.
 
 ---
-
-### Test Case Name: Messaging Functionality
-
-**Description:** Ensure the messaging functionality works correctly.
-
-**Preconditions:** User must be on the "Messaging" form.
-
-**Steps:**
-1. Select a recipient from the list.
-2. Enter a message.
-3. Click the "Send" button.
-
-**Expected Result:** The message is sent successfully, and a notification is sent to the recipient.
-
----
-
-### Test Case Name: Notification Display
-
-**Description:** Ensure the notifications are displayed correctly.
-
-**Preconditions:** User must be on the "Notifications" form.
-
-**Steps:**
-1. Click the notification icon to open the notification window.
-2. Verify that notifications are displayed correctly.
-
-**Expected Result:** All notifications are displayed correctly, and the user can delete individual notifications or all notifications.
-
----
-
-### Test Case Name: Documentation Management
-
-**Description:** Ensure the system correctly manages documentation records.
-
-**Preconditions:** User must be on the "Documentation" section of the "Create Girl" form.
-
-**Steps:**
-1. Add a new documentation record.
-2. Edit an existing documentation record.
-3. Delete a documentation record.
-4. Mention an admin in a documentation record.
-
-**Expected Result:** Documentation records are added, edited, and deleted correctly. Mentions are notified appropriately.
-
