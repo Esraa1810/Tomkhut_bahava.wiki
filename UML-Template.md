@@ -35,7 +35,7 @@ volunteer, or administrator into the system.
 ### Preconditions: 
 The administrator is logged into the system.
 ### Basic Flow:
-1. The administrator selects the "Enter New Case" option.
+1. The administrator selects the "הוספת צעירה" option.
 2. The system displays options to enter a new case, volunteer, or administrator.
 3. The administrator selects the desired option (case, volunteer, or administrator).
 4. The system displays a form to enter the relevant details.
@@ -64,7 +64,7 @@ ______________________________________________________________________
 ### Preconditions: 
 The administrator is logged into the system.
 ### Basic Flow:
-1. The administrator selects the "Manage User Profile" option.
+1. The administrator selects the "הוספת מנהל חדש " option.
 2. The system displays a list of user profiles.
 3. The administrator selects a user profile to manage.
 4. The system displays the user profile details.
