@@ -1,7 +1,5 @@
-# Architecture
-![Alt text](https://raw.githubusercontent.com/Esraa1810/Tomkhut_bahava/main/Architecture1.jpg.png)
+To add the fields `check: boolean` and `name: string` to the `Framework` class, here is the updated `mermaid` diagram:
 
-# Design
 ```mermaid
 classDiagram
     class User {
@@ -62,6 +60,8 @@ classDiagram
         +String name
         +String location
         +Array~String~ branches
+        +Boolean check
+        +String name
     }
 
     class Branches {
@@ -117,13 +117,6 @@ classDiagram
         +Timestamp time
     }
 
-    class PhoneNumber {
-        +String id
-        +String userId
-        +String number
-        +Boolean verified
-    }
-
     class Workers {
         +String id
         +String name
@@ -134,7 +127,7 @@ classDiagram
         +String details
     }
 
-    Framework --> Branches : has
+    AccompanyingFramework --> Branches : has
     Branches --> Workers : has
     Girls --> HelpRecords : has
     Volunteers --> HelpRecords : has
@@ -142,4 +135,4 @@ classDiagram
     User --> Notifications : receives
     Girls --> Documentation : has
     Volunteers --> Documentation : has
-
+```
