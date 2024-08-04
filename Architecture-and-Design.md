@@ -40,8 +40,14 @@ classDiagram
         +String id
         +Timestamp createdAt
         +String languages
-        +String religion
         +Boolean religious
+        +String profession
+        +String Able
+        +String city
+        +String comments
+        +String BirthDate
+
+
     }
 
     class Framework {
